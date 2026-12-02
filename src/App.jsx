@@ -536,7 +536,7 @@ const TOOLS = [
 
 
 /* Only products marked "Live" are shown. Change a product's status to "Live" and it appears automatically. */
-const LIVE = TOOLS.filter((t) => t.status === "Live");
+const LIVE = TOOLS; // all products; statuses shown via badge
 
 const STATUS = {
   "Live":        { dot: "#2FA36B", text: "#1B7A4C" },
