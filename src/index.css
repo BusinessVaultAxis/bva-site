@@ -1,0 +1,6 @@
+:root { color-scheme: light; }
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #F8FAF9; color: #14171A; }
+body { -webkit-font-smoothing: antialiased; }
+button { color: inherit; font: inherit; }
+img { max-width: 100%; }
